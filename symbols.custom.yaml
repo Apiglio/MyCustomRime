@@ -1,0 +1,9 @@
+patch:
+  "punctuator/symbols/+":
+    '/apy' : [sys.path.append(r"E:\ApiglioProject\ArcGISProject"), import apiglio.src.codetool.feature as af, import apiglio.src.codetool.df as adf]
+    '/aps' : [°, ⊆, ⊂, ⊄, ⊇, ⊃, ⊅, ∈, ∉, Ø, ∀, ∃]
+    '/rb'  : [load('E:\ApiglioProject\SketchupProject\SketchupScriptTool\Sel.rb')]
+  "punctuator/full_shape/[": ["【", "「", "〔", "［", "〚", "〘"]
+  "punctuator/full_shape/]": ["】", "」", "〕", "］", "〛", "〙"]
+  "punctuator/half_shape/[": ["【", "「", "〔", "［", "〚", "〘"]
+  "punctuator/half_shape/]": ["】", "」", "〕", "］", "〛", "〙"]

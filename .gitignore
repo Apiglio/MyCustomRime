@@ -1,0 +1,13 @@
+*.userdb/
+*.userdb.txt
+build/
+*.build/
+
+log/
+*.log
+*.pid
+*.lock
+
+default.custom.yaml
+installation.yaml
+user.yaml

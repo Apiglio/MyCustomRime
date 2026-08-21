@@ -1,0 +1,27 @@
+patch:
+  switches:
+    - name: ascii_mode
+      reset: 1
+      states: [ 中文, 西文 ]
+    - name: full_shape
+      states: [ 半角, 全角 ]
+    - name: zh_simp
+      reset: 1
+      states: [ 漢字, 汉字 ]
+    - name: ascii_punct
+      states: [ 。，, ．， ]
+  "speller/algebra/+":
+      - "derive/([bpmdtnlgkhzcsrwiu])an$/$1na/"
+      - "derive/([bpmfdngkhzcsrw])en$/$1ne/"
+      - "derive/ai$/ia/"
+      - "derive/([zcs])hi$/$1ih"
+      - "derive/([aeio])ng$/$1nhg"
+      - "derive/([aeio])ng$/$1gn"
+      - "derive/([aeio])ng$/n$1g"
+      - "derive/([zcsfgkhw])ei$/$1ie"
+  "punctuator/digit_separators": "."
+  
+  "engine/translators/@after last": "lua_translator@unicode_translator"
+  "engine/translators/@next": "lua_translator@calculator_translator"
+  recognizer/patterns/unicode: "^U.*$"
+  recognizer/patterns/expression: "^=.*$"
