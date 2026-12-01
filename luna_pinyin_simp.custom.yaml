@@ -20,7 +20,8 @@ patch:
       - "derive/([aeio])ng$/n$1g"
       - "derive/([zcsfgkhw])ei$/$1ie"
   "punctuator/digit_separators": "."
-  
+  "punctuator/half_shape/\\": "、"
+  "punctuator/full_shape/\\": "＼"
   "engine/translators/@after last": "lua_translator@unicode_translator"
   "engine/translators/@next": "lua_translator@calculator_translator"
   recognizer/patterns/unicode: "^U.*$"
